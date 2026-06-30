@@ -1,0 +1,147 @@
+/* Google Font Import (Poppins) - Ise CSS ke bilkul top par lagayein */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  text-align: center;
+  background-color: #0d1117; /* Premium Dark Graphite Black */
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Heading aur Text Style */
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #58a6ff; /* Soft Premium Blue */
+  text-align: center;
+  margin-top: 40px;
+  letter-spacing: 1px;
+}
+
+p {
+  font-size: 16px;
+  color: #8b949e;
+  max-width: 600px;
+  margin: 20px auto 40px auto;
+  text-align: center;
+  line-height: 1.6;
+}
+
+
+.emoji-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.box {
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  cursor: pointer;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+
+.box:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #58a6ff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(88, 166, 255, 0.2);
+}
+.happy-container{
+   display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.sad-container{
+   display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.love-container{
+   display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.fire-container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.angry-container{
+    display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.cool-container{
+    display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.bike-container{
+   display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.Home-btn{
+  background-color: #333;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  text-decoration: none;
+
+  display: inline-block;
+}
+.party-container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.animal-container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
